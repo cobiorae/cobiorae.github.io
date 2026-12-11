@@ -54,6 +54,7 @@
       .pt-feature-copy { padding: 26px; }
     }
     @media(max-width: 700px) {
+      .pt-hero .section-num { white-space: normal; overflow-wrap: anywhere; }
       .pt-feature-grid { grid-template-columns: 1fr; }
       .pt-cad-preview img { height: 280px; }
       .pt-story-section { display: block; padding-block: 38px; }

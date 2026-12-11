@@ -87,18 +87,7 @@ aria-label="Toggle navigation"
 
           <a href="#research">Research</a>
 
-          <details class="projects-dropdown">
-            <summary>Projects</summary>
-            <ul class="projects-dropdown-links">
-              <li><a href="#projects">All projects</a></li>
-              <li><a href="projects/optimal-gearing.html">Optimal Gearing</a></li>
-              <li><a href="projects/pterosaur-glider.html">Pterosaur-Inspired Glider</a></li>
-              <li><a href="projects/robotic-arm.html">Multi-DOF Robotic Arm</a></li>
-              <li><a href="projects/moonranger-interface.html">Lunar Rover–Lander Interface</a></li>
-              <li><a href="projects/wind-farm-analysis.html">Wind-Farm Wake Analysis</a></li>
-              <li><a href="projects/autonomous-mapping.html">Autonomous Mapping &amp; Exploration</a></li>
-            </ul>
-          </details>
+          <a href="#projects">Projects</a>
 
           <a href="#experience">Experience</a>
 
@@ -816,9 +805,9 @@ fill="var(--taupe)" stroke="var(--brown)" stroke-width="2.4" stroke-linejoin="ro
 
             <h3>Optimal Gearing in Biological & Robotic Systems</h3>
 
-            <p>Investigating how mechanical advantage in biological muscles can inform the design of robotic actuators and transmissions through musculoskeletal modeling and computational analysis.</p>
+            <p>Robots need transmissions that balance force, speed, and efficiency. I used OpenSim and Python to quantify biological mechanical advantage and compare actuator–gearing tradeoffs. The computational results identify promising design choices, with hardware validation still needed.</p>
 
-            <div class="project-tags" aria-label="Project topics and tools"><span>Biomechanics</span><span>OpenSim</span><span>Python</span></div>
+            <div class="project-tags" aria-label="Technical skills and tools"><span>OpenSim</span><span>Python</span><span>Actuator Design</span></div>
           <span class="project-action">Explore project <span aria-hidden="true">↗</span></span>
 
           </a>
@@ -891,9 +880,9 @@ fill="var(--stone)" stroke="var(--black)" stroke-width="2.1" stroke-linejoin="ro
 
             <h3>Pterosaur-Inspired Glider</h3>
 
-            <p>Exploring bio-inspired flight through aerodynamic analysis and mechanical design, using pterosaur wing morphology to inform a low-speed glider.</p>
+            <p>Efficient gliders could support low-energy aerial exploration. I evaluated pterosaur-inspired airfoil profiles with XFOIL/XFLR5 and developed wing geometry in CAD. The simulations helped narrow candidate designs, while complete-aircraft flight performance remains untested.</p>
 
-            <div class="project-tags" aria-label="Project topics and tools"><span>Aerodynamics</span><span>XFOIL / XFLR5</span><span>CAD</span></div>
+            <div class="project-tags" aria-label="Technical skills and tools"><span>Aerodynamics</span><span>XFOIL / XFLR5</span><span>CAD</span></div>
           <span class="project-action">Explore project <span aria-hidden="true">↗</span></span>
 
           </a>
@@ -948,9 +937,9 @@ data-photo-fit="cover"
 
             <h3>Multi-DOF Robotic Arm</h3>
 
-            <p>Designed and constructed a joystick-controlled robotic arm, integrating mechanical design, motor selection, and control systems to explore accessible robotic manipulation.</p>
+            <p>Affordable assistive manipulators could help people complete everyday tasks. For my capstone, I calculated joint torque, selected motors, and helped build a joystick-controlled robotic arm. Initial tests demonstrated joint motion but exposed mechanical and wiring limitations.</p>
 
-            <div class="project-tags" aria-label="Project topics and tools"><span>Mechanical Design</span><span>Fusion 360</span><span>Prototyping</span></div>
+            <div class="project-tags" aria-label="Technical skills and tools"><span>Torque Sizing</span><span>Fusion 360</span><span>Prototyping</span></div>
           <span class="project-action">Explore project <span aria-hidden="true">↗</span></span>
 
           </a>
@@ -1077,16 +1066,16 @@ stroke="var(--stone)" stroke-width="12"></path>
 
             <h3>Lunar Rover–Lander Interface</h3>
 
-            <p>Developed a mechanical interface concept for protecting and deploying a lunar rover, incorporating enclosure mechanisms, CAD modeling, and deployment visualization.</p>
+            <p>Lunar rovers require protection during transport and reliable deployment after landing. As mechanical lead, I designed a rover–lander enclosure and deployment concept in Fusion 360. CAD motion studies demonstrated the proposed sequence; physical testing remains future work.</p>
 
-            <div class="project-tags" aria-label="Project topics and tools"><span>Space Robotics</span><span>Fusion 360</span><span>Mechanisms</span></div>
+            <div class="project-tags" aria-label="Technical skills and tools"><span>Mechanism Design</span><span>Fusion 360</span><span>Space Robotics</span></div>
           <span class="project-action">Explore project <span aria-hidden="true">↗</span></span>
 
           </a>
 
         </div>
 
-
+      
       <!-- Smaller supporting projects follow the four featured projects. -->
       <div class="more-work" aria-labelledby="more-work-heading">
         <div class="more-work-heading">
@@ -1115,10 +1104,8 @@ stroke="var(--stone)" stroke-width="12"></path>
             <div class="more-work-copy">
               <div class="project-meta"><span>STANFORD SURF</span><span>RESEARCH</span></div>
               <h4>Wind-Farm Wake Analysis</h4>
-              <p>Used LIDAR, SCADA data, and Python to investigate how turbine wakes affect downstream power production.</p>
-              <div class="project-tags" aria-label="Project topics and tools">
-                <span>Fluid Mechanics</span><span>LIDAR / SCADA</span><span>Python</span>
-              </div>
+              <p>Understanding turbine wakes can help improve renewable-electricity production. At Stanford, I processed LIDAR and SCADA measurements in Python to compare turbine power under different wind conditions. The analysis supported wake-related performance investigations, without establishing a final loss estimate.</p>
+              <div class="project-tags" aria-label="Technical skills and tools"><span>Python</span><span>LIDAR / SCADA</span><span>Data Analysis</span></div>
               <span class="more-work-link">Explore project <span aria-hidden="true">↗</span></span>
             </div>
           </a>
@@ -1138,10 +1125,8 @@ stroke="var(--stone)" stroke-width="12"></path>
             <div class="more-work-copy">
               <div class="project-meta"><span>MOBILE ROBOTICS</span><span>COURSE PROJECT</span></div>
               <h4>Autonomous Mapping &amp; Exploration</h4>
-              <p>Built 3D occupancy maps from depth-camera data and applied sampling-based planning to simulated robot exploration.</p>
-              <div class="project-tags" aria-label="Project topics and tools">
-                <span>3D Mapping</span><span>RRT</span><span>Motion Planning</span>
-              </div>
+              <p>Autonomous robots need reliable maps and routes to explore unfamiliar environments. I combined simulated depth sensing, 3D occupancy mapping, and RRT/A* planning. The resulting simulations generated maps and routes, providing a foundation for further benchmarking.</p>
+              <div class="project-tags" aria-label="Technical skills and tools"><span>3D Occupancy Grids</span><span>RRT / A*</span><span>Depth Sensing</span></div>
               <span class="more-work-link">Explore project <span aria-hidden="true">↗</span></span>
             </div>
           </a>

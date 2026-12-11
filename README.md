@@ -65,7 +65,7 @@ Then complete step 6 above. You may need to authenticate with GitHub when pushin
 
 ## 3. Personalize the website before sharing it
 
-**Adding photos or scientific figures:** See [IMAGE_GUIDE.md](IMAGE_GUIDE.md). The site now automatically swaps selected placeholder illustrations with real files from `assets/projects/`, using filenames listed in the guide. The pterosaur homepage card now has a generic airfoil schematic rather than a possibly misleading creature silhouette.
+**Adding photos or scientific figures:** See [IMAGE_GUIDE.md](IMAGE_GUIDE.md). The site now automatically swaps selected placeholder illustrations with real files from each project’s folder under `assets/projects/`, using the filenames listed in the guide.
 
 **Start with `index.html`:**
 

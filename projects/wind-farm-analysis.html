@@ -1,73 +1,37 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#FFDBBB">
-  <meta name="description" content="Analysis of wind-farm wakes and turbine performance using LIDAR and SCADA data during Stanford SURF research.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFDBBB"><meta name="description" content="Using field measurements and Python to investigate how turbine wakes affect renewable-energy production.">
   <title>Wind-Farm Wake Analysis | Chisom Obiora</title>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../styles.css">
-  <link rel="stylesheet" href="../project-additions.css">
-  <script defer src="../script.js"></script>
+  <link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="../project-detail.css">
+  <script src="../script.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="shell nav-row">
-      <a class="wordmark" href="../index.html" aria-label="Chisom Obiora, home">
-        <span class="wordmark-mark" aria-hidden="true">CO<span class="mark-dot">.</span></span>
-        <span class="wordmark-label">CHISOM OBIORA</span>
-      </a>
-      <button class="nav-toggle" id="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
-      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
-        <a href="../index.html#about">About</a>
-        <a href="../index.html#research">Research</a>
-        <a href="../index.html#projects">Projects</a>
-        <a href="../index.html#experience">Experience</a>
-        <a href="../index.html#cv">CV</a>
-        <a class="nav-contact" href="../index.html#contact">Contact <span aria-hidden="true">↗</span></a>
-      </nav>
-    </div>
-  </header>
-  <main id="main">
-    <section class="shell subpage-hero">
-      <a class="back-link" href="../index.html#projects">← Back to selected work</a>
-      <span class="section-num">RESEARCH / STANFORD SURF · 2023</span>
-      <h1>Wind-Farm Wake Analysis</h1>
-      <p class="subpage-summary">Studying how upstream turbine wakes affect wind conditions and downstream energy production using field measurements and Python.</p>
-      <div class="detail-tags"><span>Fluid Mechanics</span><span>Python</span><span>LIDAR / SCADA</span><span>Data Analysis</span></div>
-    </section>
-    <section class="shell"><div class="detail-banner"><strong>How do turbine wakes change <em>energy production?</em></strong></div></section>
-    <section class="shell detail-content">
-      <aside>PROJECT DETAILS / 01</aside>
-      <div class="detail-article">
-        <h2>Overview</h2>
-        <p>Wind farms can produce renewable electricity at scale, but upstream turbines alter the flow reaching downstream machines. During a summer research fellowship in Stanford University’s Computational Fluid Physics Laboratory, I investigated how these wake interactions affect turbine performance. I worked with LIDAR and supervisory control and data acquisition (SCADA) measurements from a wind-farm site and used Python to examine power curves, compare upwind and downwind turbines, and investigate anomalous operating points. This data-driven analysis helped characterize possible wake-related performance differences and provided experience connecting fluid mechanics to operational measurements. Specific numerical findings should be added after reviewing the final analysis outputs.</p>
-        <h2>My Contributions</h2>
-        <ul><li>Processed and explored wind-farm LIDAR and SCADA measurements using Python.</li><li>Compared turbine performance and power-curve behavior for upwind and downwind conditions.</li><li>Investigated anomalous data and considered how wake effects could influence measured power output.</li><li>Prepared analysis figures to communicate relationships between wind conditions and turbine performance.</li></ul>
-        <h2>Design Process &amp; Methods</h2>
-        <p>The project combined observational measurements with comparisons designed to separate upstream flow conditions from turbine-to-turbine interactions.</p>
-        <div class="project-steps">
-          <div class="project-step"><span class="step-index">01</span><h3>Prepare measurements</h3><p>Inspect data quality, identify relevant conditions, and organize operational observations.</p></div><div class="project-step"><span class="step-index">02</span><h3>Compare power behavior</h3><p>Evaluate turbine power curves and differences between upstream and downstream locations.</p></div><div class="project-step"><span class="step-index">03</span><h3>Interpret wake effects</h3><p>Relate observed performance differences to the aerodynamics of turbine wakes and measurement limitations.</p></div>
-        </div>
-        <h2>Results &amp; Evaluation</h2>
-        <p>The analysis examined turbine power behavior and differences associated with wake exposure. The resulting plots provide evidence for evaluating wake-related power losses, but this portfolio draft does not claim a specific numerical improvement, loss percentage, or validated causal effect. Add representative comparisons and uncertainty or data-selection limitations from the final project.</p>
-        <h2>Project Figures</h2>
-        <p class="figure-intro">Add your actual figures in <code>assets/projects/</code> using the names below. The placeholder will automatically be replaced when the image is available.</p>
-        <div class="image-placeholders">
-        <figure class="project-figure" data-photo="../assets/projects/wind-farm-layout.png" data-photo-alt="Wind-farm layout and wake comparison visualization" data-photo-fit="contain"><div class="image-placeholder">ADD YOUR FIGURE<br>Wind-farm layout / wake conditions</div><figcaption>Wind-farm layout or wake-condition diagram.</figcaption></figure><figure class="project-figure" data-photo="../assets/projects/wind-farm-power-curve.png" data-photo-alt="Turbine power curves from the wind-farm analysis" data-photo-fit="contain"><div class="image-placeholder">ADD YOUR FIGURE<br>Upwind vs. downwind power curves</div><figcaption>Measured turbine power behavior under selected wind conditions.</figcaption></figure>
-        </div>
-        <div class="detail-note">Portfolio draft: confirm publication clearance for any Stanford or wind-farm data before uploading original figures. Replace this note with a concise key finding after final review.</div>
-        <h2>Conclusions &amp; Next Steps</h2>
-        <p>This work strengthened my ability to interpret aerodynamic phenomena using real-world operational data. Before publishing a final technical conclusion, I plan to select representative, approved results and describe the magnitude and limitations of the observed effects.</p>
-      </div>
-    </section>
-    <section class="shell next-projects"><a href="../index.html#projects">← View all projects</a></section>
-  </main>
-  <footer class="footer shell">
-    <span>© <span id="year">2026</span> Chisom Obiora</span>
-    <span>Designed with curiosity. Built with HTML, CSS &amp; JavaScript.</span>
-  </footer>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="shell nav-row"><a class="wordmark" href="../index.html" aria-label="Chisom Obiora, home"><span class="wordmark-mark" aria-hidden="true">CO<span class="mark-dot">.</span></span><span class="wordmark-label">CHISOM OBIORA</span></a><button class="nav-toggle" id="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation"><span></span><span></span><span></span></button><nav class="primary-nav" id="primary-nav" aria-label="Primary navigation"><a href="../index.html#about">About</a><a href="../index.html#research">Research</a><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../index.html#cv">CV</a><a class="nav-contact" href="../index.html#contact">Contact <span aria-hidden="true">↗</span></a></nav></div></header>
+<main id="main">
+<section class="shell subpage-hero pt-hero"><a class="back-link" href="../index.html#projects">← Back to selected work</a><span class="section-num">RESEARCH / STANFORD SURF · 2023</span><h1>Wind-Farm Wake Analysis</h1><p class="subpage-summary">Using field measurements and Python to investigate how turbine wakes affect renewable-energy production.</p><div class="detail-tags" aria-label="Project skills"><span>Python</span><span>LIDAR / SCADA</span><span>Fluid Mechanics</span><span>Data Analysis</span></div></section>
+<section class="shell pt-feature" aria-label="Project at a glance"><div class="pt-feature-grid"><figure class="pd-feature-art" data-photo="../assets/projects/wind-farm-cover.jpg" data-photo-alt="Illustration or photo of Wind-Farm Wake Analysis" data-photo-fit="contain"><svg aria-label="Simplified wind turbine and wake illustration" fill="none" role="img" viewbox="0 0 160 130">
+<g stroke="var(--brown)" stroke-linecap="round" stroke-width="2.5">
+<path d="M54 48v71M100 37v82"></path><circle cx="54" cy="48" fill="var(--peach)" r="4"></circle>
+<circle cx="100" cy="37" fill="var(--peach)" r="4"></circle>
+<path d="M54 48l-3-31m3 31-25 19m25-19 27 17M100 37L96 5m4 32-27 16m27-16 26 15"></path>
+</g>
+<g stroke="var(--taupe)" stroke-dasharray="6 6" stroke-width="2">
+<path d="M12 84h23M119 72h29M119 89h29"></path>
+</g>
+<path d="M8 120h146" opacity=".5" stroke="var(--brown)"></path>
+</svg></figure><div class="pt-feature-copy"><span class="pt-kicker">Engineering in context</span><h2>How do upstream turbines influence downstream power?</h2><p>Wake interactions can reduce usable wind energy. Operational data offer a way to investigate when and where these effects appear.</p><dl class="pt-facts"><div><dt>Role</dt><dd>Data preparation and performance analysis</dd></div><div><dt>Tools</dt><dd>Python, LIDAR, SCADA</dd></div><div><dt>Context</dt><dd>Stanford SURF · Computational Fluid Physics</dd></div></dl></div></div></section>
+<nav class="shell pt-jump" aria-label="Project sections"><a href="#overview">Overview</a><a href="#contributions">My Contributions</a><a href="#methods">Methods</a><a href="#results">Results &amp; Evaluation</a><a href="#conclusions">Conclusions</a></nav>
+<section class="shell pt-story-section" id="overview"><div class="pt-rail">01 / Project Overview</div><div class="pt-body"><h2>Overview</h2><p>Wind power can reduce reliance on fossil fuels, but upstream turbines change the wind field seen by downstream machines and may lower energy production. During a Stanford Summer Undergraduate Research Fellowship in Professor Sanjiva Lele’s research group, I investigated wind-farm performance using LIDAR wind measurements and SCADA turbine-operating data from a field site. I used Python to clean and compare observations, examine power curves, and investigate how wind direction and turbine placement relate to measured output. The resulting comparisons characterized operating patterns relevant to wake interactions. Because field measurements are influenced by multiple factors, these exploratory analyses should not be treated as a definitive causal estimate of wake losses.</p></div></section>
+<section class="shell pt-story-section" id="contributions"><div class="pt-rail">02 / Individual Role</div><div class="pt-body"><h2>My Contributions</h2><ul><li>Wrote Python workflows for loading, filtering, and quality-checking wind-farm measurement data.</li><li>Explored wind direction, turbine performance, and power-curve behavior using SCADA observations.</li><li>Compared turbines under selected operating conditions to study potential wake interactions.</li><li>Prepared visualizations and interpreted patterns in the context of wind-farm aerodynamics.</li></ul></div></section>
+<section class="shell pt-story-section" id="methods"><div class="pt-rail">03 / Approach</div><div class="pt-body"><h2>Design Process &amp; Methods</h2><div class="pt-steps"><div class="pt-step"><span class="pt-step-num">01</span><h3>Prepare field data</h3><p>Apply basic quality filters and align wind measurements with turbine-operating records.</p></div><div class="pt-step"><span class="pt-step-num">02</span><h3>Compare turbines</h3><p>Plot power and wind-related variables, including differences by wind direction.</p></div><div class="pt-step"><span class="pt-step-num">03</span><h3>Interpret the flow</h3><p>Relate observed power patterns to turbine layout and wake exposure, while considering confounders.</p></div></div></div></section>
+<section class="shell pt-story-section" id="results"><div class="pt-rail">04 / Evidence</div><div class="pt-body"><h2>Results &amp; Evaluation</h2><p>The analysis produced turbine-performance comparisons and plots relating measured power to wind conditions. These visualizations were used to examine where upstream and downstream turbines might experience different inflow environments.</p><p>The work was evaluated through data quality checks and consistency of comparative plots. A final wake-loss percentage has not been established here; stronger conclusions would require controlled binning, uncertainty treatment, and additional validation.</p><div class="pt-results-list"><div class="pt-result"><h3>Evidence available</h3><p>Quality-controlled measurement subsets and comparative power-curve plots.</p></div><div class="pt-result"><h3>Caution</h3><p>Observed power differences alone do not isolate wake causality.</p></div></div><h3 style="margin-top:28px">Project figures</h3><div class="pd-figure-row"><figure class="pd-figure" data-photo="../assets/projects/wind-farm-layout.png" data-photo-alt="Wind farm site or turbine layout diagram used for analysis" data-photo-fit="contain"><div class="pd-figure-placeholder"><span class="pd-placeholder-icon" aria-hidden="true">▤</span><strong>Site layout or wake-direction diagram</strong><small>Replace with your project figure in assets/projects/</small></div><figcaption>Show turbine positions and the wind directions used for comparisons.</figcaption></figure><figure class="pd-figure" data-photo="../assets/projects/wind-farm-power-curve.png" data-photo-alt="Plot comparing turbine power curves for different wind conditions" data-photo-fit="contain"><div class="pd-figure-placeholder"><span class="pd-placeholder-icon" aria-hidden="true">▤</span><strong>Turbine power comparison</strong><small>Replace with your project figure in assets/projects/</small></div><figcaption>Add a labeled power-curve plot with selected data filters and units.</figcaption></figure></div><p class="pt-note"><strong>Publishing note:</strong> Add your own labeled figures and results before submitting this as a fully documented technical project. Do not present illustrative graphics as experimental evidence.</p></div></section>
+<section class="shell pt-story-section" id="conclusions"><div class="pt-rail">05 / Reflection</div><div class="pt-body"><h2>Conclusions &amp; Next Steps</h2><p>The project demonstrated how aerodynamic questions can be investigated using measurements rather than idealized models alone. The most important lesson was the value of careful data selection before interpreting physical trends.</p><p>A more complete evaluation would apply standardized wind-condition bins and quantify uncertainty in inferred wake losses.</p></div></section>
+<section class="shell next-projects pt-next"><span class="section-num">KEEP EXPLORING</span><div class="pt-next-links"><a href="autonomous-mapping.html">Autonomous Mapping &amp; Exploration ↗</a><a href="optimal-gearing.html">Optimal Gearing in Biological &amp; Robotic Systems ↗</a><a href="pterosaur-glider.html">Pterosaur-Inspired Glider ↗</a></div></section>
+</main>
+<footer class="footer shell"><span>© <span id="year">2026</span> Chisom Obiora</span><span>Designed with curiosity. Built with HTML, CSS &amp; JavaScript.</span></footer>
 </body>
 </html>

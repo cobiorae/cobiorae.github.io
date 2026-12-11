@@ -1,26 +1,30 @@
 # Adding your own project images (no code changes needed for default filenames)
 
-This website now has **optional real-image slots**. You can keep any existing starter drawings that you like. When you put a photo or plot with the filename listed below in `assets/projects/`, the site automatically swaps in that image. If you haven't added a file yet, the original illustration or placeholder stays visible.
+This website now has **optional real-image slots**. You can keep any existing starter drawings that you like. When you put a photo or plot with the filename listed below in its project folder under `assets/projects/`, the site automatically swaps in that image. If you haven't added a file yet, the original illustration or placeholder stays visible.
 
 ## Step-by-step: your pterosaur project
 
-1. In the cloned repository, open the `assets` folder and create a folder called `projects` if it doesn't exist.
+1. In the cloned repository, open `assets/projects/pterosaur-glider/`.
 2. Export a representative real figure or photo from your pterosaur project.
-3. Save it with the name `pterosaur-cover.jpg` in `assets/projects/`. **Use actual JPEG format** for a `.jpg` file (don't rename a PNG without converting it).
-4. For your detailed pterosaur project page, place an airfoil comparison plot at `assets/projects/pterosaur-airfoil.png`, and your concept drawing, photo or CAD image at `assets/projects/pterosaur-concept.jpg`.
-5. Preview your local `index.html`, then commit and push the image files to GitHub. The homepage cover should update automatically and the two figures should show up in the pterosaur project page.
+3. Save it with the name `pterosaur-cover.jpg` in that folder. **Use actual JPEG format** for a `.jpg` file (don't rename a PNG without converting it).
+4. For the detail page, save the finalized lift plot as `pterosaur-lift-plot.png` in the same folder. The CAD screenshot is already there as `pterosaur-reference.png`.
+5. Preview your local `index.html`, then commit and push the image files to GitHub. The homepage cover should update automatically and the lift plot should show up in the pterosaur project page.
 6. Edit the `<figcaption>` text in `projects/pterosaur-glider.html` to describe your actual figures and analysis. Avoid posting unverified or confidential results.
 
 ## Built-in filenames
 
-| Project | Homepage cover image | Detail page image 1 | Detail page image 2 |
-| --- | --- | --- | --- |
-| Optimal Gearing | `gearing-cover.jpg` | `gearing-results.png` | `gearing-model.png` |
-| Pterosaur Glider | `pterosaur-cover.jpg` | `pterosaur-airfoil.png` | `pterosaur-concept.jpg` |
-| Robotic Arm | `robotic-arm-cover.jpg` | `robotic-arm-cad.jpg` | `robotic-arm-prototype.jpg` |
-| MoonRanger Interface | `moonranger-cover.jpg` | `moonranger-cad.jpg` | `moonranger-sequence.jpg` |
+Each folder below is inside `assets/projects/`. You can store CAD files, sketches, and other source material in the matching folder. The website displays files referenced in its HTML.
 
-All 12 files belong in **`assets/projects/`**, which is relative to your repository root. These are filenames only, not supplied images. Add only the ones you have; the rest keep the original artwork or placeholders.
+| Project folder | Homepage cover | Detail page files |
+| --- | --- | --- |
+| `optimal-gearing/` | `gearing-cover.jpg` | `gearing-results.png`, `gearing-model.png` |
+| `pterosaur-glider/` | `pterosaur-cover.jpg` | `pterosaur-reference.png` (included), `pterosaur-lift-plot.png` |
+| `robotic-arm/` | `robotic-arm-cover.jpg` | `robotic-arm-cad.jpg`, `robotic-arm-prototype.jpg` |
+| `moonranger-interface/` | `moonranger-cover.jpg` | `moonranger-cad.jpg`, `moonranger-sequence.jpg` |
+| `wind-farm-analysis/` | `wind-farm-cover.jpg` | `wind-farm-layout.png`, `wind-farm-power-curve.png` |
+| `autonomous-mapping/` | `mapping-cover.jpg` | `mapping-grid.png`, `mapping-rrt.png` |
+
+Optional slots keep their existing illustrations or placeholders until you add the matching files.
 
 ## Using PNG/WebP instead of JPG
 
@@ -28,7 +32,7 @@ Keep the real file extension and change the matching `data-photo` attribute in t
 
 ```html
 <div class="project-art art-glider"
-     data-photo="assets/projects/pterosaur-cover.png"
+     data-photo="assets/projects/pterosaur-glider/pterosaur-cover.png"
      data-photo-alt="Airfoil simulation from my pterosaur glider project"
      data-photo-fit="contain">
 ```
@@ -49,7 +53,7 @@ Project detail pages are one directory deeper, so their paths start with `../ass
 Since you've already cloned and pushed your GitHub Pages repository:
 
 1. Copy the modified code files from this update into your existing local repository (or make the same edits yourself).
-2. Add images to `assets/projects/`.
+2. Add images to the corresponding project folder.
 3. Open GitHub Desktop, verify the list of changed files, enter a commit message such as `Update About and add project figures`, click **Commit to main**, then **Push origin**.
 4. Refresh your public site once GitHub Pages finishes deploying. If you still see an older image, hard-refresh or check filename capitalization.
 

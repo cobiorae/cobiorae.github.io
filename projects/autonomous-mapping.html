@@ -1,73 +1,35 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#FFDBBB">
-  <meta name="description" content="Simulation-based 3D occupancy mapping and autonomous robotic exploration using depth cameras and motion planning.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFDBBB"><meta name="description" content="Integrating simulated depth sensing, 3D occupancy maps, and search/planning algorithms for exploration in unknown environments.">
   <title>Autonomous Mapping &amp; Exploration | Chisom Obiora</title>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../styles.css">
-  <link rel="stylesheet" href="../project-additions.css">
-  <script defer src="../script.js"></script>
+  <link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="../project-detail.css">
+  <script src="../script.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="shell nav-row">
-      <a class="wordmark" href="../index.html" aria-label="Chisom Obiora, home">
-        <span class="wordmark-mark" aria-hidden="true">CO<span class="mark-dot">.</span></span>
-        <span class="wordmark-label">CHISOM OBIORA</span>
-      </a>
-      <button class="nav-toggle" id="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
-      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
-        <a href="../index.html#about">About</a>
-        <a href="../index.html#research">Research</a>
-        <a href="../index.html#projects">Projects</a>
-        <a href="../index.html#experience">Experience</a>
-        <a href="../index.html#cv">CV</a>
-        <a class="nav-contact" href="../index.html#contact">Contact <span aria-hidden="true">↗</span></a>
-      </nav>
-    </div>
-  </header>
-  <main id="main">
-    <section class="shell subpage-hero">
-      <a class="back-link" href="../index.html#projects">← Back to selected work</a>
-      <span class="section-num">ROBOTICS / MOBILE ROBOTICS · 2026</span>
-      <h1>Autonomous Mapping &amp; Exploration</h1>
-      <p class="subpage-summary">Building a spatial representation of unfamiliar environments and planning autonomous exploration with depth-camera measurements and sampling-based methods.</p>
-      <div class="detail-tags"><span>3D Mapping</span><span>Log-Odds</span><span>RRT</span><span>Open3D</span><span>Python</span></div>
-    </section>
-    <section class="shell"><div class="detail-banner"><strong>How can robots explore <em>unknown space?</em></strong></div></section>
-    <section class="shell detail-content">
-      <aside>PROJECT DETAILS / 01</aside>
-      <div class="detail-article">
-        <h2>Overview</h2>
-        <p>Robots operating in unfamiliar environments must discover obstacles and plan safe movements without a complete map. In a Mobile Robotics project at Carnegie Mellon University, I implemented a depth-camera simulation workflow to build three-dimensional occupancy maps and support autonomous exploration. I used log-odds updates to combine successive depth measurements into an occupancy representation, then worked with sampling-based planning approaches such as rapidly exploring random trees (RRT) to investigate candidate motions and exploration paths. The work included visualization and testing in simulated environments with different levels of complexity. These experiments illustrate the relationship between mapping quality, planning behavior, and the challenges of navigating unobserved space.</p>
-        <h2>My Contributions</h2>
-        <ul><li>Implemented occupancy-grid updates from simulated depth-camera data.</li><li>Used log-odds representations to accumulate evidence about free and occupied space.</li><li>Developed or evaluated RRT-based exploration and path planning in simulated environments.</li><li>Visualized maps, sampled trees, and paths with Python and Open3D.</li></ul>
-        <h2>Design Process &amp; Methods</h2>
-        <p>The exploration workflow converts sensor measurements into a spatial map, uses that map to reason about reachable space, and checks planned routes in simulation.</p>
-        <div class="project-steps">
-          <div class="project-step"><span class="step-index">01</span><h3>Sense the environment</h3><p>Simulate depth-camera measurements from a robot viewpoint.</p></div><div class="project-step"><span class="step-index">02</span><h3>Update a 3D map</h3><p>Integrate measurements into a log-odds occupancy grid representing known and unknown space.</p></div><div class="project-step"><span class="step-index">03</span><h3>Plan &amp; visualize</h3><p>Use sampling-based planning and map visualizations to inspect exploration in different environments.</p></div>
-        </div>
-        <h2>Results &amp; Evaluation</h2>
-        <p>The simulation work produced occupancy-map and planning visualizations for exploring environments of varying complexity. A final evaluation should report representative completion behavior, planning time, map coverage, or failure cases from your actual runs. The current page intentionally avoids invented performance metrics.</p>
-        <h2>Project Figures</h2>
-        <p class="figure-intro">Add your actual figures in <code>assets/projects/</code> using the names below. The placeholder will automatically be replaced when the image is available.</p>
-        <div class="image-placeholders">
-        <figure class="project-figure" data-photo="../assets/projects/mapping-grid.png" data-photo-alt="3D occupancy-grid visualization of a simulated environment" data-photo-fit="contain"><div class="image-placeholder">ADD YOUR FIGURE<br>3D occupancy grid</div><figcaption>Depth measurements accumulated into a 3D occupancy representation.</figcaption></figure><figure class="project-figure" data-photo="../assets/projects/mapping-rrt.png" data-photo-alt="Exploration planning tree or simulated planned trajectory" data-photo-fit="contain"><div class="image-placeholder">ADD YOUR FIGURE<br>RRT tree / planned path</div><figcaption>Sampling-based exploration path or planning tree from simulation.</figcaption></figure>
-        </div>
-        <div class="detail-note">Portfolio draft: replace the example descriptions with results and screenshots from your actual runs, especially if different homework components were evaluated separately.</div>
-        <h2>Conclusions &amp; Next Steps</h2>
-        <p>This project connected perception, spatial representation, and motion planning in a common robotics workflow. Next, I would highlight a few difficult environments, explain what limited exploration performance, and show how the planner responds to incomplete or changing map information.</p>
-      </div>
-    </section>
-    <section class="shell next-projects"><a href="../index.html#projects">← View all projects</a></section>
-  </main>
-  <footer class="footer shell">
-    <span>© <span id="year">2026</span> Chisom Obiora</span>
-    <span>Designed with curiosity. Built with HTML, CSS &amp; JavaScript.</span>
-  </footer>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="shell nav-row"><a class="wordmark" href="../index.html" aria-label="Chisom Obiora, home"><span class="wordmark-mark" aria-hidden="true">CO<span class="mark-dot">.</span></span><span class="wordmark-label">CHISOM OBIORA</span></a><button class="nav-toggle" id="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation"><span></span><span></span><span></span></button><nav class="primary-nav" id="primary-nav" aria-label="Primary navigation"><a href="../index.html#about">About</a><a href="../index.html#research">Research</a><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../index.html#cv">CV</a><a class="nav-contact" href="../index.html#contact">Contact <span aria-hidden="true">↗</span></a></nav></div></header>
+<main id="main">
+<section class="shell subpage-hero pt-hero"><a class="back-link" href="../index.html#projects">← Back to selected work</a><span class="section-num">COURSE PROJECT / MOBILE ROBOTICS</span><h1>Autonomous Mapping &amp; Exploration</h1><p class="subpage-summary">Integrating simulated depth sensing, 3D occupancy maps, and search/planning algorithms for exploration in unknown environments.</p><div class="detail-tags" aria-label="Project skills"><span>3D Occupancy Mapping</span><span>Depth Camera</span><span>RRT</span><span>A*</span></div></section>
+<section class="shell pt-feature" aria-label="Project at a glance"><div class="pt-feature-grid"><figure class="pd-feature-art" data-photo="../assets/projects/mapping-cover.jpg" data-photo-alt="Illustration or photo of Autonomous Mapping &amp; Exploration" data-photo-fit="contain"><svg aria-label="Simplified 3D occupancy grid and planned path illustration" fill="none" role="img" viewbox="0 0 160 130">
+<g stroke="var(--brown)" stroke-width="2">
+<path d="M22 34l35-18 34 19-35 19-34-20zm34 20v44L22 79V34m34 20 35-19v44L56 98"></path>
+<path d="M68 77l33-19 36 20-35 21-34-22zm34 22v20L68 99V77m34 22 35-21v21l-35 20"></path>
+</g>
+<path d="M33 65l23 13 15-8 15 10 22-13" stroke="var(--taupe)" stroke-dasharray="5 5" stroke-width="4"></path>
+<circle cx="33" cy="65" fill="var(--brown)" r="5"></circle>
+<circle cx="108" cy="67" fill="var(--brown)" r="5"></circle>
+</svg></figure><div class="pt-feature-copy"><span class="pt-kicker">Engineering in context</span><h2>How can a robot explore a place it has never seen?</h2><p>Autonomous exploration connects sensing, mapping, and route selection so a robot can reason about obstacles and reachable space.</p><dl class="pt-facts"><div><dt>Role</dt><dd>Simulation and mapping/planning implementation</dd></div><div><dt>Tools</dt><dd>Depth-camera simulation, 3D grids, RRT, A*</dd></div><div><dt>Context</dt><dd>Carnegie Mellon Mobile Robotics course</dd></div></dl></div></div></section>
+<nav class="shell pt-jump" aria-label="Project sections"><a href="#overview">Overview</a><a href="#contributions">My Contributions</a><a href="#methods">Methods</a><a href="#results">Results &amp; Evaluation</a><a href="#conclusions">Conclusions</a></nav>
+<section class="shell pt-story-section" id="overview"><div class="pt-rail">01 / Project Overview</div><div class="pt-body"><h2>Overview</h2><p>Robots used for inspection, disaster response, or planetary exploration may enter spaces without a prior map. To help them navigate, this Mobile Robotics course project developed a simulation-based mapping and exploration workflow. I implemented depth-camera measurements, updated a three-dimensional occupancy grid to distinguish known and unknown space, and explored candidate routes using RRT-based exploration and A* planning. The simulator produced map visualizations and planned paths that demonstrate how sensing and search methods can work together. The results establish a working computational pipeline, but quantitative claims about coverage, planning efficiency, or robustness require additional benchmarks.</p></div></section>
+<section class="shell pt-story-section" id="contributions"><div class="pt-rail">02 / Individual Role</div><div class="pt-body"><h2>My Contributions</h2><ul><li>Built or adapted a simulated depth-camera sensing workflow to generate environmental measurements.</li><li>Implemented 3D occupancy-grid updates from depth data.</li><li>Applied RRT exploration and A* route planning to simulated environments.</li><li>Generated map and path visualizations for debugging and evaluating planning behavior.</li></ul></div></section>
+<section class="shell pt-story-section" id="methods"><div class="pt-rail">03 / Approach</div><div class="pt-body"><h2>Design Process &amp; Methods</h2><div class="pt-steps"><div class="pt-step"><span class="pt-step-num">01</span><h3>Simulate perception</h3><p>Generate depth observations and convert them into spatial measurements.</p></div><div class="pt-step"><span class="pt-step-num">02</span><h3>Update the world model</h3><p>Mark free, occupied, and unknown regions in a three-dimensional grid.</p></div><div class="pt-step"><span class="pt-step-num">03</span><h3>Explore and plan</h3><p>Use RRT-based exploration and A* routing to identify and visualize candidate paths.</p></div></div></div></section>
+<section class="shell pt-story-section" id="results"><div class="pt-rail">04 / Evidence</div><div class="pt-body"><h2>Results &amp; Evaluation</h2><p>The computational pipeline generated occupancy maps and route visualizations from simulated depth-camera data. These outputs show that perception, representation, and planning modules were connected in a common workflow.</p><p>The current evaluation is qualitative, based on maps and path examples. Reliable comparisons would require tests of map accuracy, exploration coverage, collision rate, and planning time across multiple environments.</p><div class="pt-results-list"><div class="pt-result"><h3>What worked</h3><p>Simulated 3D map construction and route generation.</p></div><div class="pt-result"><h3>What remains</h3><p>Quantitative coverage, reliability, and runtime comparisons across test environments.</p></div></div><h3 style="margin-top:28px">Project figures</h3><div class="pd-figure-row"><figure class="pd-figure" data-photo="../assets/projects/mapping-grid.png" data-photo-alt="3D occupancy grid generated from depth-camera simulation" data-photo-fit="contain"><div class="pd-figure-placeholder"><span class="pd-placeholder-icon" aria-hidden="true">▤</span><strong>Occupancy-grid visualization</strong><small>Replace with your project figure in assets/projects/</small></div><figcaption>Show free, occupied, and unexplored space in one representative simulation.</figcaption></figure><figure class="pd-figure" data-photo="../assets/projects/mapping-path.png" data-photo-alt="Planned exploration path through occupancy grid" data-photo-fit="contain"><div class="pd-figure-placeholder"><span class="pd-placeholder-icon" aria-hidden="true">▤</span><strong>Planned robot route</strong><small>Replace with your project figure in assets/projects/</small></div><figcaption>Use a route or search-tree visualization with start and goal labels.</figcaption></figure></div><p class="pt-note"><strong>Publishing note:</strong> Add your own labeled figures and results before submitting this as a fully documented technical project. Do not present illustrative graphics as experimental evidence.</p></div></section>
+<section class="shell pt-story-section" id="conclusions"><div class="pt-rail">05 / Reflection</div><div class="pt-body"><h2>Conclusions &amp; Next Steps</h2><p>The project connected simulated perception with spatial representation and planning, illustrating the algorithmic foundations that support robotic exploration.</p><p>Next, I would benchmark the pipeline across more complex maps and quantify planning performance and coverage.</p></div></section>
+<section class="shell next-projects pt-next"><span class="section-num">KEEP EXPLORING</span><div class="pt-next-links"><a href="moonranger-interface.html">Lunar Rover–Lander Interface ↗</a><a href="wind-farm-analysis.html">Wind-Farm Wake Analysis ↗</a><a href="robotic-arm.html">Multi-DOF Robotic Arm ↗</a></div></section>
+</main>
+<footer class="footer shell"><span>© <span id="year">2026</span> Chisom Obiora</span><span>Designed with curiosity. Built with HTML, CSS &amp; JavaScript.</span></footer>
 </body>
 </html>

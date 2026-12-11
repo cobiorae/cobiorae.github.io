@@ -37,3 +37,8 @@
 @media(max-width: 760px) { .more-work-heading { align-items: start; flex-direction: column; } .more-work-grid { grid-template-columns: 1fr; } .more-work-card { grid-template-columns: 115px minmax(0,1fr); } .project-steps { grid-template-columns: 1fr; } }
 @media(max-width: 450px) { .more-work-card { grid-template-columns: 1fr; } .more-work-art { min-height: 148px; max-height: 190px; border-right: 0; border-bottom: 1px solid var(--line); } .more-work-art svg { width: min(200px,70%); } .more-work-art.has-photo .uploaded-photo { min-height: 148px; } }
 @media(prefers-reduced-motion: reduce) { .more-work-card { transition: none; } .more-work-card:hover { transform: none; } }
+
+/* Rubric refresh: legible card abstracts and skill tags. */
+.project-card p { max-width: 100%; }
+.project-tags span { line-height: 1.45; }
+.more-work-copy p { font-size: 12.5px; line-height: 1.75; }

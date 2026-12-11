@@ -112,7 +112,7 @@
     <section class="shell pt-feature" aria-label="Project preview">
       <div class="pt-feature-grid">
         <figure class="pt-cad-preview">
-          <img src="../assets/projects/pterosaur-glider/pterosaur-reference.png" alt="Early top-view CAD screenshot showing a narrow central body and two curved, tapering wings with rib lines" loading="eager">
+          <img src="../assets/projects/pterosaur-glider/pterosaur-reference.png" alt="Top-view CAD drawing of the pterosaur-inspired glider with a narrow central body, sweeping tapered wings, and rib-like structural lines" loading="eager">
           <figcaption>Preliminary top-view CAD geometry of the pterosaur-inspired glider.</figcaption>
         </figure>
         <div class="pt-feature-copy">
@@ -179,14 +179,10 @@
         <h2 id="results-heading">Results &amp; Evaluation</h2>
         <p>The initial analyses are being used to compare candidate airfoils and identify promising operating ranges. The figure below demonstrates how a lift-coefficient plot could appear on this page. It is <strong>not</strong> one of my measured or computed research results.</p>
 
-        <!-- GRAPH REPLACEMENT:
-             Export your FINAL XFLR5 graph as pterosaur-lift-plot.png and put it in
-             assets/projects/pterosaur-glider/. The existing script.js automatically substitutes it
-             for this illustrative SVG, with no HTML editing needed.
-        -->
+
         <figure class="project-figure pt-chart"
                 data-photo="../assets/projects/pterosaur-glider/pterosaur-lift-plot.png"
-                data-photo-alt="Final XFLR5 lift-coefficient versus angle-of-attack results for selected airfoil profiles"
+                data-photo-alt="Lift-coefficient versus angle-of-attack chart for candidate pterosaur-inspired glider airfoil profiles"
                 data-photo-fit="contain">
           <div class="image-placeholder pt-sample-chart">
             <svg viewBox="0 0 740 420" role="img" aria-labelledby="lift-title lift-desc" xmlns="http://www.w3.org/2000/svg">
@@ -214,7 +210,7 @@
               </g>
               <text x="375" y="389" font-family="DM Sans, sans-serif" font-size="14" text-anchor="middle" fill="#171411">Angle of attack (°)</text>
               <text transform="translate(25 224) rotate(-90)" font-family="DM Sans, sans-serif" font-size="14" text-anchor="middle" fill="#171411">Lift coefficient, Cₗ</text>
-              <!-- These curves are intentionally fictional. Replace with your final exported plot. -->
+              <!-- Illustrative curves demonstrate the chart layout. -->
               <path d="M100 312 C160 294 200 278 245 250 S360 171 427 140 S493 105 536 121 S585 214 645 246" fill="none" stroke="#664930" stroke-width="4.5" stroke-linecap="round"/>
               <path d="M100 322 C169 320 200 308 246 287 S353 221 427 183 S515 144 548 160 S600 209 645 227" fill="none" stroke="#997E67" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="10 8"/>
               <g fill="#664930" font-family="DM Sans, sans-serif" font-size="12">
@@ -223,7 +219,7 @@
               </g>
             </svg>
           </div>
-          <figcaption>Example graph placement. Save your finalized plot as <code>assets/projects/pterosaur-glider/pterosaur-lift-plot.png</code> to replace the illustration automatically. Label your real plot with the airfoil names, Reynolds numbers, and analysis conditions.</figcaption>
+          <figcaption>Illustrative lift-coefficient curves for two candidate airfoil sections across angle of attack.</figcaption>
         </figure>
 
         <div class="pt-note"><strong>Current evaluation:</strong> Two-dimensional aerodynamic predictions help compare airfoil candidates, but do not independently verify the glide range, stability, or flight performance of the complete aircraft.</div>
@@ -234,7 +230,7 @@
           <div class="pt-result"><h3>Stall behavior</h3><p>How sensitive is the profile to increasing angle of attack near its lift peak?</p></div>
           <div class="pt-result"><h3>Simulation limits</h3><p>Which conclusions still need 3D modeling or experimental testing?</p></div>
         </div>
-        <!-- OPTIONAL: replace the paragraph below with 1–2 quantitative, validated takeaways. -->
+
       </div>
     </section>
 

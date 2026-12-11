@@ -79,7 +79,6 @@
 .pd-figure.has-photo .pd-figure-placeholder { display:none; }
 .pd-figure.has-photo .uploaded-photo { display:block; }
 .pd-figure figcaption { display:block; font-size:12px; color:var(--brown); line-height:1.65; margin:9px 2px 0; }
-.pd-figure .pd-figure-placeholder { height:100%; }
 .pd-keyline { font-size:11px; text-transform:uppercase; letter-spacing:.12em; font-weight:700; color:var(--brown); margin-bottom:9px; display:block; }
 .pd-feature-copy .pt-facts { margin-top:24px; }
 @media (max-width:700px) { .pd-feature-art { min-height:250px; border-right:0; border-bottom:1px solid var(--line); } .pd-figure-row { grid-template-columns:1fr; } }
